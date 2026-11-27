@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Lokesh</h1>
+    <script>
+
+       let car={
+        name:"Rolls Royce",
+        price:"8.9cr",
+        color:"Black"
+       }     //diff b/w dot and box notation=
+       let p="price";
+       console.log(car[p])
+
+       //Aob:Array of Objects:it is a container,collectin of objects,similar structure.
+       let shinchan=[
+        {name:"Himawari",age:2,power:"shiny"},
+        {name:"Heroshi",age:35,power:"Socks"},
+        {name:"Bowchan",age:5,power:"Nose"}
+    ]
+
+       let maps= shinchan.map((element,index,array)=>{
+        console.log(index);
+        return element.age*2
+       })
+       console.log(maps)
+    </script>
+</body>
+</html>
